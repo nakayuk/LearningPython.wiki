@@ -151,10 +151,14 @@ HTMLでは専用の面倒な書式(\&amp;、\&lt;、\&gt;、\&quot;)が必要だ
 たとえば~~こんな~~かんじ
 
 ---
+## 感想
 
 数式を書けないのがGitHub Wikiの大きな欠点
 
-Web上でTexを表示するにはJavaScriptライブラリのMathJaxが一般的ぽいんだけど、
+Web上でTeXを表示するにはJavaScriptライブラリのMathJaxが一般的ぽいんだけど、
 GitHub Wikiでは安全性の理由から過去に禁止されてしまって2015年2月現在まだ使えないみたい
 
 数式を画像として貼り付けるしかないっぽい
+
+[Qiita(キータ)](http://qiita.com/Qiita/items/c686397e4a0f4f11683d)というサービスでは
+\`\`\`ではさむときに\`\`\`の後にmathと付けるだけでTeX打てるらしい。将来的にはQiitaに移ろうかなあ
