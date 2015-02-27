@@ -4,7 +4,7 @@
 * [標準ライブラリ](http://docs.python.jp/3.4/library/)
 
 # 入門
-進化が著しいので古い解説は避けよう。特にPython 2.x系ではなくPython 3.x系の解説を見よう
+Pythonの進化は速いので古い解説は避けよう。特にPython 2.x系ではなくPython 3.x系の解説を見よう
 * [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
