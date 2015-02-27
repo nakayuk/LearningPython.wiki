@@ -10,6 +10,13 @@
 * [Python 入門](http://python.keicode.com/)
 
 # How to (Windows)
+## Pythonのインストール
+[Python for Windows インストールメモ](http://www.aoki.ecei.tohoku.ac.jp/~ito/python_windows.html)を見るとよいよ
+* 公式サイトから最新版のインストーラをダウンロードしてインストール
+* コマンドプロンプトでPythonを起動できるようにしたいので、インストールしたフォルダのパスを通す
+    - パスを通す: コマンドプロンプトでどのディレクトリにいてもそのファイルを実行できるようにすること
+        + Win8.1なら、スタートを右クリック→システム→システムの詳細設定→環境変数で、環境変数PATH(なければ作る。あったら;で区切って追加)にインストールしたフォルダの場所(C:\Python**など)を追加。これで、コマンドプロンプトで`Python`と打つと起動するはず
+        + pathが通っているかどうかは、コマンドプロンプトで`path`と打って全てのpathを表示してみれば分かる
 
 # Version履歴
 ver|year
@@ -21,3 +28,7 @@ ver|year
 ---|---
 3.3|2012.09
 3.4|2014.03
+
+作者はオランダ人のGuido van Rossum
+* 05-12 Google
+* 13-   Dropbox
