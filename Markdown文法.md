@@ -1,5 +1,3 @@
-京都北山 \\( \alpha \\) ステーション！
-
 このページは、
 [su324749さんのmarkdown-memo](https://github.com/su324749/markdown-memo/blob/master/markdown.md)
 などの内容を圧縮して自分用に再構成した感じのページです
@@ -152,6 +150,11 @@ HTMLでは専用の面倒な書式(\&amp;、\&lt;、\&gt;、\&quot;)が必要だ
 ### \~~:　取り消し線 
 たとえば~~こんな~~かんじ
 
-``` math
-F(s)=\int_{0}^{\infty}f(t)e^{-st}dt
-```
+---
+
+数式を書けないのがGitHub Wikiの大きな欠点
+
+Web上でTexを表示するにはJavaScriptライブラリのMathJaxが一般的ぽいんだけど、
+GitHub Wikiでは安全性の理由から過去に禁止されてしまって2015年2月現在まだ使えないみたい
+
+数式を画像として貼り付けるしかないっぽい
