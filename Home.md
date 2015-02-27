@@ -7,6 +7,9 @@
 
 Markdown文法はHTMLコードの略記法みたいなもので、普通のHTMLコードも混ぜて使えるよ
 
+## [Python概要](Python)
+
+
 # 読みたいものリスト
 だいたいTODOリスト。
 
