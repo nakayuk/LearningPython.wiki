@@ -18,9 +18,9 @@
         + Win8.1なら、スタートを右クリック→システム→システムの詳細設定→環境変数で、環境変数PATH(なければ作る。既にあれば;で区切って追加)にインストールしたフォルダの場所(C:\Python**など)を追加。これで、コマンドプロンプトで`Python`と打つと起動するようになる
         + pathが通っているかどうかは、コマンドプロンプトで`path`と打って全てのpathを表示してみれば分かる
 
-##
+## パッケージ管理ソフトのインストール
 [Python パッケージ管理技術まとめ (pip, setuptools, easy_install, etc)](http://www.yunabe.jp/docs/python_package_management.html)を見るとよいよ
-*
+* パッケージ管理システムからPythonのモジュールを自動で検索してインストールやアップデートしてくれるツール
 
 # Version履歴
 ver|year
