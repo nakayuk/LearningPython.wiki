@@ -10,6 +10,8 @@ Pythonの進化は速いので古い解説は避けよう。
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
 
+---
+
 # 環境を導入しよう (主にWindows)
 ## インストール
 [Python for Windows インストールメモ](http://www.aoki.ecei.tohoku.ac.jp/~ito/python_windows.html)を見るとよいよ
@@ -48,9 +50,9 @@ Pythonの売りは豊富なパッケージ。
 とりあえずインストールするもの
 * IPython関連すべて: `pip install ipython[all]`
 
-##
+---
 
-# Version履歴
+### Version履歴
 ver|year
 ---|---
 0.9|1991
