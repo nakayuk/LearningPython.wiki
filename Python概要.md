@@ -52,7 +52,7 @@ Pythonの売りは豊富なパッケージ。
 
 ---
 
-### Version履歴
+### Version履歴の概要
 ver|year
 ---|---
 0.9|1991
