@@ -3,14 +3,14 @@
 * [言語リファレンス](http://docs.python.jp/3/reference/)
 * [標準ライブラリ](http://docs.python.jp/3.4/library/)
 
-# 入門
+# 入門サイト
 Pythonの進化は速いので古い解説は避けよう。
 特に、数年以上前だとPython 2.x系の解説が多いんだけどPython 2.x系は今のPython 3.x系と互換性がないので避けよう。
 * [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
 
-# How to (Windows)
+# 環境を導入しよう (主にWindows)
 ## インストール
 [Python for Windows インストールメモ](http://www.aoki.ecei.tohoku.ac.jp/~ito/python_windows.html)を見るとよいよ
 * 公式サイトから最新版のインストーラをダウンロードしてインストール
@@ -21,7 +21,7 @@ Pythonの進化は速いので古い解説は避けよう。
 
 こうして、コマンドプロンプトで`python`と打つと起動するようになる
 
-## パッケージ管理ソフトについて
+## パッケージ管理ソフトを使おう
 Pythonの売りは豊富なパッケージ。
 パッケージの一覧は[PyPI](https://pypi.python.org/pypi)(Python Package Index) で見られるけど、
 ここからいちいち人間がパッケージをインストールやアップデートするのは大変。
@@ -42,6 +42,12 @@ Pythonの売りは豊富なパッケージ。
 * パッケージhogeをアップデート: `pip install -U hoge`
    - pipを最新版にするためにさっそく　`pip install -U pip`してみよう
 * パッケージhogeをアンインストール: `pip uninstall -U hoge`
+* インストール済パッケージ一覧: `pip freeze` または `pip list`
+
+とりあえずインストールする
+* ipython関連: `pip install ipython[all]`
+
+##
 
 # Version履歴
 ver|year
