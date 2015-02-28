@@ -4,13 +4,14 @@
 * [標準ライブラリ](http://docs.python.jp/3.4/library/)
 
 # 入門
-Pythonの進化は速いので古い解説は避けよう。特にPython 2.x系ではなくPython 3.x系の解説を見よう
+Pythonの進化は速いので古い解説は避けよう。
+特に昔のPython 2.x系は今のPython 3.x系と互換性がないので、Python 2.x系の解説は避けよう。
 * [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
 
 # How to (Windows)
-## Pythonのインストール
+## インストール
 [Python for Windows インストールメモ](http://www.aoki.ecei.tohoku.ac.jp/~ito/python_windows.html)を見るとよいよ
 * 公式サイトから最新版のインストーラをダウンロードしてインストール
 * コマンドプロンプトでPythonを起動できるようにしたいので、インストールしたフォルダのパスを通す
@@ -19,9 +20,18 @@ Pythonの進化は速いので古い解説は避けよう。特にPython 2.x系�
 これで、コマンドプロンプトで`python`と打つと起動するようになる
         + パスが通っているかどうかは、コマンドプロンプトで`path`と打って全てのpathを表示してみれば分かる
 
-## パッケージ管理ソフトのインストール
-[Python パッケージ管理技術まとめ (pip, setuptools, easy_install, etc)](http://www.yunabe.jp/docs/python_package_management.html)を見るとよいよ
-* パッケージ管理システムからPythonのモジュールを自動で検索してインストールやアップデートしてくれるツール
+## パッケージ管理ソフトについて
+Pythonのパッケージの一覧は[PyPI](https://pypi.python.org/pypi)(Python Package Index) で見られるけど、
+ここからいちいち人間がパッケージをインストールやアップデートするのは大変。
+そこで、パッケージ管理ソフトとよばれる「パッケージを自動で検索してインストールやアップデートしてくれるパッケージ」を使う。
+* 「モジュール」とは再利用できるコードのファイルのことで、「パッケージ」とはたくさんのモジュールをディレクトリ構造にまとめて１つの再利用可能な部品のようにしたディレクトリのことっぽい
+
+パッケージ管理ソフトにもpipやらsetuptools(easy_install)やら幾つかあり、2015年1月時点での決定版はpip。
+昔はダウンロードしてインストールしてたみたいだけど、Python3.4以降には元からpipが入っているので今や何もしなくてよし
+* もはや詳しく知る必要がなくなったわけだけど、詳しくは[Python パッケージ管理技術まとめ (pip, setuptools, easy_install, etc)](http://www.yunabe.jp/docs/python_package_management.html) を参照
+
+
+
 
 # Version履歴
 ver|year
