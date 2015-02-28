@@ -3,19 +3,6 @@
 * [言語リファレンス](http://docs.python.jp/3/reference/)
 * [標準ライブラリ](http://docs.python.jp/3.4/library/)
 
-# Version履歴
-ver|year
----|---
-0.9|1991
-1.0|1994
-2.0|2000
-3.0|2008
----|---
-3.3|2012.09
-3.4|2014.03
-
-作者はオランダ人のGuido van Rossum (2005-2012 Google, 2013- Dropbox)
-
 # 入門
 Pythonの進化は速いので古い解説は避けよう。
 特に、数年以上前だとPython 2.x系の解説が多いんだけどPython 2.x系は今のPython 3.x系と互換性がないので避けよう。
@@ -55,3 +42,18 @@ Pythonの売りは豊富なパッケージ。
 * パッケージhogeをアップデート: `pip install -U hoge`
    - pipを最新版にするためにさっそく　`pip install -U pip`してみよう
 * パッケージhogeをアンインストール: `pip uninstall -U hoge`
+
+# Version履歴
+ver|year
+---|---
+0.9|1991
+1.0|1994
+2.0|2000
+3.0|2008
+---|---
+3.3|2012.09
+3.4|2014.03
+
+作者はオランダ人のGuido van Rossum (2005-2012 Google, 2013- Dropbox)
+
+Pythonを使っている有名なサービス: YouTube, Dropbox, Instagram, Reddit, edX
