@@ -47,5 +47,11 @@ Pythonの売りは豊富なパッケージ。
 * pipは既にパスを通してあるScriptsフォルダに入ってるので、コマンドプロンプトで`pip`と打つと起動して使い方が表示される
 
 ### pipの使い方
+使い方は`pip`と打てば出る。fugaコマンドの使い方はヘルプオプション`-h`をつけて`pip fuga -h`と打てば出る。
+[pipの使い方 (2014/1バージョン)](http://tdoc.info/blog/2014/01/15/pip.html)が詳しい
 
-
+よく使うものまとめ
+* パッケージhogeをインストール: `pip install hoge`
+* パッケージhogeをアップデート: `pip install -U hoge`
+   - pipを最新版にするためにさっそく　`pip install -U pip`してみよう
+* パッケージhogeをアンインストール: `pip uninstall -U hoge`
