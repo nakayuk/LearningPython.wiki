@@ -24,8 +24,7 @@ start|2001
 
 ### Jupiter プロジェクトへ
 2014年夏頃より、IPythonは言語に依存しないより大きなプロジェクトJupiterへと発展
-* Jupiter: PythonやJuliaやRおよび他のさまざまな言語による、データサイエンスのためのウェブベース対話型計算プラットフォーム
-* [現在の対応言語](https://github.com/ipython/ipython/wiki/IPython-kernels-for-other-languages)は
-Haskell, Ruby, Go, Scala, Matlab, Javascriptなど他多数
+* Jupiter: のさまざまな言語による、データサイエンスのためのウェブベース対話型計算プラットフォーム
+* Julia, Python, Rをもじった命名。[現在の対応言語](https://github.com/ipython/ipython/wiki/IPython-kernels-for-other-languages)はHaskell, Ruby, Go, Scala, Erlang, Perl, Matlab, Javascriptなど他多数
 
 将来的には、IPythonはJupiterのPython担当部分として位置づけられるそうだ
