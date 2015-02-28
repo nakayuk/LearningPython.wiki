@@ -3,9 +3,22 @@
 * [言語リファレンス](http://docs.python.jp/3/reference/)
 * [標準ライブラリ](http://docs.python.jp/3.4/library/)
 
+# Version履歴
+ver|year
+---|---
+0.9|1991
+1.0|1994
+2.0|2000
+3.0|2008
+---|---
+3.3|2012.09
+3.4|2014.03
+
+作者はオランダ人のGuido van Rossum (2005-2012 Google, 2013- Dropbox)
+
 # 入門
 Pythonの進化は速いので古い解説は避けよう。
-特に昔のPython 2.x系は今のPython 3.x系と互換性がないので、Python 2.x系の解説は避けよう。
+特に、数年以上前だとPython 2.x系の解説が多いんだけどPython 2.x系は今のPython 3.x系と互換性がないので避けよう。
 * [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
@@ -31,22 +44,8 @@ Pythonの売りは豊富なパッケージ。
 パッケージ管理ソフトにもpipやらsetuptools(easy_install)やら幾つかあり、2015年1月時点での決定版はpip。
 昔はダウンロードしてインストールするのに四苦八苦してたみたいだけど、Python3.4以降には元からpipが入っているので今や何もしなくてよし
 * もはや詳しく知る必要がなくなったわけだけど、詳しくは[Python パッケージ管理技術まとめ (pip, setuptools, easy_install, etc)](http://www.yunabe.jp/docs/python_package_management.html) を参照
-* pipは既にパスを通してあるScriptsフォルダに入ってるので、コマンドプロンプトで'pip'と打つと起動して使い方が表示される
+* pipは既にパスを通してあるScriptsフォルダに入ってるので、コマンドプロンプトで`pip`と打つと起動して使い方が表示される
 
 ### pipの使い方
 
 
-# Version履歴
-ver|year
----|---
-0.9|1991
-1.0|1994
-2.0|2000
-3.0|2008
----|---
-3.3|2012.09
-3.4|2014.03
-
-作者はオランダ人のGuido van Rossum
-* 05-12 Google
-* 13-   Dropbox
