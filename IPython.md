@@ -19,10 +19,10 @@ start|2001
 2.0|2014.04
 3.0|2015.02
 
-作者[Fernando Perez](http://fperez.org/)(素粒子理論Ph.D)は現在UC Berkeleyでニューロイメージングの研究をしてる
+作者[Fernando Perez](http://fperez.org/)(素粒子理論Ph.D) は現在UC Berkeleyでニューロイメージングの研究してる
 
 ### Jupiter プロジェクトへ
 2014年夏頃より、IPythonは言語に依存しないより大きなプロジェクトJupiterへと発展
-*Jupiter: PythonやJuliaやRおよび他のさまざまな言語による、データサイエンスのためのウェブベース対話型計算プラットフォーム
+* Jupiter: PythonやJuliaやRおよび他のさまざまな言語による、データサイエンスのためのウェブベース対話型計算プラットフォーム
 
 将来的には、IPythonはJupiterのPython担当部分として位置づけられるそうだ
