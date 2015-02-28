@@ -13,6 +13,7 @@
 
 ### Version履歴の概要
 ver|year
+---|---
 start|2001
 1.0|2013.03
 2.0|2014.04
@@ -20,4 +21,9 @@ start|2001
 
 作者[Fernando Perez](http://fperez.org/)(素粒子理論Ph.D)は現在UC Berkeleyでニューロイメージングの研究をしている。
 
-2014年夏よりIPythonは言語に依存しないより大きなプロジェクトJupiter(PythonやJuliaやRおよび他のさまざまな言語による、データサイエンスのためのウェブベース対話型計算プラットフォーム)へと発展しており、将来的にはIPythonはJupiterのPython担当部分として位置づけられることになる
+### Jupiter プロジェクトへ
+2014年夏頃より、IPythonは言語に依存しないより大きなプロジェクトJupiterへと発展している
+
+Jupiterは、PythonやJuliaやRおよび他のさまざまな言語による、データサイエンスのためのウェブベース対話型計算プラットフォームである
+
+将来的にはIPythonはJupiterのPython担当部分として位置づけられることになる
