@@ -43,7 +43,7 @@ Pythonの売りは豊富なパッケージ。
    - pipを最新版にするためにさっそく　`pip install -U pip`してみよう
 * パッケージhogeをアンインストール: `pip uninstall -U hoge`
 * インストール済パッケージ一覧: `pip freeze` または `pip list`(こちらはpipとsetuptoolsも表示される)
-   - freezeでは、"パッケージ==バージョン"というフォーマット(要件フォーマット)で表示される。同じパッケージを全部インストールしたい他のパソコンがあるときは、この一覧をtxtファイルにして渡し、要件オプション`-r`を使った`pip install -r hoge.txt`とすればよい
+   - freezeでは、"パッケージ==バージョン"というフォーマット(要件フォーマット)で表示される。同じパッケージを全部インストールしたい他のパソコンがあるときは、この一覧をtxtファイルにして渡し、要件オプション`-r`を使って`pip install -r hoge.txt`とすればよい
 
 とりあえずインストールする
 * ipython関連: `pip install ipython[all]`
