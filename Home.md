@@ -24,7 +24,6 @@ http://it-ebooks.info/book/1041/
 
 (%time foo()でその一行/セル先頭の%%timeでセル全体の実行時間を計るとか、foo? って打つとヘルプが出てくるとか)
 ## IPython Notebook
-[install](http://ipython.org/ipython-doc/stable/install/install.html)
 
 [公式のチュートリアル](http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/Notebook/Index.ipynb)
 
