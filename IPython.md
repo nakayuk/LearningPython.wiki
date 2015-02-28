@@ -11,9 +11,6 @@
 * コード・ハイライティング
 
 ---
-<img src="/cgi-bin/mimetex.cgi?F(x)=\int{f(x)}\,dx"
-      alt="F(x)=integral f(x)dx">
----
 
 ### Version履歴の概要
 ver|year
