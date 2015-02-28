@@ -19,7 +19,7 @@ start|2001
 2.0|2014.04
 3.0|2015.02
 
-作者[Fernando Perez](http://fperez.org/)(素粒子理論Ph.D) は現在UC Berkeleyでニューロイメージングの研究してる
+作者[Fernando Perez](http://fperez.org/) (素粒子理論Ph.D) は現在UC Berkeleyでニューロイメージングの研究してる
 
 ### Jupiter プロジェクトへ
 2014年夏頃より、IPythonは言語に依存しないより大きなプロジェクトJupiterへと発展
