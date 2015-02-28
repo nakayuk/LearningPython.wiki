@@ -5,7 +5,7 @@
 
 # 入門サイト
 Pythonの進化は速いので古い解説は避けよう。
-特に、数年以上前だとPython 2.x系の解説が多いんだけどPython 2.x系は今のPython 3.x系と互換性がないので避けよう。
+特に、数年以上前だとPython 2系の解説が多いんだけどPython 2系は今のPython 3系と互換性がないので避けよう。
 * [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
