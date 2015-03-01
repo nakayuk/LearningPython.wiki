@@ -156,7 +156,7 @@ HTMLでは専用の面倒な書式(\&amp;、\&lt;、\&gt;、\&quot;)が必要だ
 数式を書けないのがGitHub Wikiの大きな欠点
 * Web上でTeXを表示するにはJavaScriptライブラリのMathJaxが一般的ぽいんだけど、
 GitHub Wikiでは安全性の理由から過去に禁止されてしまって2015年2月現在まだ使えないみたい
-*数式を画像として貼り付けるしかないっぽい
+* 数式を画像として貼り付けるしかないっぽい
     - 画像生成サイト: [Share The Formula You Found](http://formula.s21g.com/)
     - mimetexやtexvcなどといった技術使えばできるかも(特に試していない)
 
