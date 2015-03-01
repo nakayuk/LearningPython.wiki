@@ -13,7 +13,7 @@ Pythonの環境を整備して、Pythonを学ぼう！
 ## [IPython概要](IPython概要)
 Python書くならIPythonを使おう！
 
-IPythonとは、もともとPythonにあった対話型シェルを強力に拡張したやつだ
+IPythonとは、もともとPythonにあった対話型シェルを強力に拡張した対話型シェルだ
 
 
 # 読みたいものリスト
