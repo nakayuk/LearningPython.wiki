@@ -6,7 +6,8 @@
 もともとPythonにあった対話型シェルを強力に拡張したもの
 
 # 主な拡張機能
-[IPython quick ref sheets](https://damontallen.github.io/IPython-quick-ref-sheets/)
+機能の早見表 [IPython quick ref sheets](https://damontallen.github.io/IPython-quick-ref-sheets/)
+
 ### タブ補完
 何でも補完できる
 * 変数、関数、オブジェクト、メソッドの名前
@@ -16,7 +17,7 @@
 * マジック関数(後述) の名前
 
 ### ヘルプ
-hogeについて知りたければ`hoge?`あるいは`?hoge`と打つ。
+hogeについて知りたければ`hoge?`あるいは`?hoge`と打つ
 * `hoge??`あるいは`??hoge`でより詳細な情報
 * マジック関数(後述) にも使える
 
@@ -37,8 +38,9 @@ In [1]: %%timeit piyo1
 ```
 と1文づつ入力して最後にEnterで打ち切る
 
+各マジックの解説: [Built-in magic commands](http://ipython.org/ipython-doc/dev/interactive/magics.html)
 
-
+[マジック関数まとめ](マジック関数まとめ)
 
 ### シェルスクリプト
 シェルスクリプトが使える行頭に!をつけると
