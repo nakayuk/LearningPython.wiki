@@ -5,7 +5,7 @@
 
 # 入門サイト
 Pythonの進化は速いので古い解説は避けよう。
-特に、数年以上前だとPython 2系の解説が多いんだけどPython 2系は今のPython 3系と互換性がないので避けよう。
+特に、数年以上前だとPython 2系の解説が多いんだけどPython 2系は今のPython 3系と互換性がないので避けよう
 * [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
@@ -16,7 +16,8 @@ Pythonの進化は速いので古い解説は避けよう。
 ## インストール
 [Python for Windows インストールメモ](http://www.aoki.ecei.tohoku.ac.jp/~ito/python_windows.html)を見るとよいよ
 * 公式サイトから最新版のインストーラをダウンロードしてインストール
-* コマンドラインシェル(以下シェル。Windowsではコマンドプロンプトのこと) でPythonを使えるようにしたいので、インストールしたフォルダ(C:\\Python\*\*など)　とその中のScriptsフォルダ(C:\\Python\*\*\Scriptsなど)　のパスを通す
+* コマンドラインシェルでPythonを使えるようにしたいので、インストールしたフォルダ(C:\\Python\*\*など)　とその中のScriptsフォルダ(C:\\Python\*\*\Scriptsなど)　のパスを通す
+    - コマンドラインシェル: Windowsではコマンドプロンプトのこと。以下シェル 
     - パスを通す: シェルでどのディレクトリにいてもそのファイルを実行できるようにすること
         + Win8.1なら、スタートを右クリック→システム→システムの詳細設定→環境変数で、環境変数PATH(なければ作る)にインストールしたフォルダとScriptsフォルダの場所を書き加えればよし。今のように要素が複数ある時は要素を;で区切ってC:\\Python\*\*;C:\\Python\*\*\Scriptsなどと書く
         + パスが通っているかどうかは、シェルで`path`と打って全てのpathを表示してみれば分かる
