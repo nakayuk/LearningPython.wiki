@@ -8,10 +8,13 @@
 Markdown文法はHTMLコードの略記法みたいなもので、普通のHTMLコードも混ぜて使えるよ
 
 ## [Python概要](Python概要)
-便利なサイトのまとめ、環境を導入する方法など
+次にPythonの環境を整備して、Pythonを学ぼう！
 
 ## [IPython概要](IPython概要)
-IPythonとは、もともとPythonにあった対話型シェルを強力に拡張したもの
+Python書くならIPythonを使おう！
+
+IPythonとは、もともとPythonにあった対話型シェルを強力に拡張したやつだ
+
 
 # 読みたいものリスト
 だいたいTODOリスト。
