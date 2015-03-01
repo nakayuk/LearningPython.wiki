@@ -35,3 +35,6 @@ http://it-ebooks.info/book/1041/
 
 ## matplotlib
 [公式のチュートリアル](http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-4-Matplotlib.ipynb)
+
+## Cython
+<http://nbviewer.ipython.org/github/ipython/ipython/blob/1.x/examples/notebooks/Cell%20Magics.ipynb>
