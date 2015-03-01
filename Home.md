@@ -8,7 +8,7 @@
 Markdown文法はHTMLコードの略記法みたいなもので、普通のHTMLコードも混ぜて使えるよ
 
 ## [Python概要](Python概要)
-次にPythonの環境を整備して、Pythonを学ぼう！
+Pythonの環境を整備して、Pythonを学ぼう！
 
 ## [IPython概要](IPython概要)
 Python書くならIPythonを使おう！
