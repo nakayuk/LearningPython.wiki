@@ -1,6 +1,10 @@
+`ipython`で起動するよ
+
 * [公式チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
 * [IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
 * [IPython Tips & Tricks](http://ipython.org/ipython-doc/stable/interactive/tips.html)
+
+---
 
 # 主な機能
 機能の早見表 [IPython quick ref sheets](https://damontallen.github.io/IPython-quick-ref-sheets/)
