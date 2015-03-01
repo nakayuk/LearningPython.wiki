@@ -1,9 +1,13 @@
 # IPython とは
+もともとPythonにあった対話型シェルを強力に拡張したもの
+
 [公式チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
 
 [IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
 
-もともとPythonにあった対話型シェルを強力に拡張したもの
+[IPython Tips & Tricks](http://ipython.org/ipython-doc/stable/interactive/tips.html)
+
+
 
 # 主な拡張機能
 機能の早見表 [IPython quick ref sheets](https://damontallen.github.io/IPython-quick-ref-sheets/)
@@ -41,6 +45,11 @@ In [1]: %%timeit piyo1
 各マジックの解説: [Built-in magic commands](http://ipython.org/ipython-doc/dev/interactive/magics.html)
 
 [マジック関数まとめ](マジック関数まとめ)
+
+### 履歴の参照
+カーソルキーの上下↑↓　In Out
+_,__,___
+%hist
 
 ### シェルスクリプト
 シェルスクリプトが使える行頭に!をつけると
