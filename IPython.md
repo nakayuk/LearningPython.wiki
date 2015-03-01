@@ -1,15 +1,8 @@
-# IPython とは
-もともとPythonにあった対話型シェルを強力に拡張したもの
+* [公式チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
+* [IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
+* [IPython Tips & Tricks](http://ipython.org/ipython-doc/stable/interactive/tips.html)
 
-[公式チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
-
-[IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
-
-[IPython Tips & Tricks](http://ipython.org/ipython-doc/stable/interactive/tips.html)
-
-
-
-# 主な拡張機能
+# 主な機能
 機能の早見表 [IPython quick ref sheets](https://damontallen.github.io/IPython-quick-ref-sheets/)
 
 ### タブ補完
@@ -58,6 +51,7 @@ _,__,___
 ### シェルスクリプト
 シェルスクリプト`hoge`を使いたいときには`!hoge`とする
 * windowsではcygwin入れないと使えない
+* !!で出力を取得
 
 しかしそもそも大体のシェルスクリプトはラインマジックとして実装されているのでwindowsでも問題なく使える
 * ls
