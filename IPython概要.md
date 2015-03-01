@@ -1,4 +1,4 @@
-`ipython`で起動するよ
+シェルに`ipython`と打てば起動するよ
 
 * [公式チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
 * [IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
