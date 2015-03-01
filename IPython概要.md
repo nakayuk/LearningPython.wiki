@@ -1,5 +1,3 @@
-シェルに`ipython`と打てば起動するよ
-
 * [公式チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
 * [IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
 * [IPython Tips & Tricks](http://ipython.org/ipython-doc/stable/interactive/tips.html)
@@ -52,14 +50,17 @@ In [1]: %%timeit piyo1
 _,__,___
 %hist
 
-### シェルスクリプト
-シェルスクリプト`hoge`を使いたいときには`!hoge`とする
-* windowsではcygwin入れないと使えない
-* !!で出力を取得
+### シェルコマンド
+シェルコマンド`hoge`を使うには`!hoge`と打つ
+* !!で結果を出力させる
+* シェルコマンドとはUNIXシェルコマンドの略であって、Windowsのシェル（コマンドプロンプト）ではもともとシェルコマンドが使えない。
+    - WindowsでもUNIXコマンドが使える環境であるCygwinを導入しよう。Cygwinのシェルを使ってもよいが、Cygwinをインストールしたフォルダ(C:\cygwinとかC:\cygwin64とか)の下の\binのパスを通せばコマンドプロンプトでも使えるようになる
+    - Windows上のUNIX環境としてはCygwinを使うよりは仮想マシンとしてLinuxを使うのが主流になってきたけれど、プログラミングで使う上では動作の速さを優先してCygwinを使う方が良いと思われる
+        + 仮想マシン: OSを他のOS上の１アプリケーションとして動作させたもの。近年はマシンパワーの向上により簡単にできるようになった。VMwareやVirtualBoxが有名
 
-しかしそもそも大体のシェルスクリプトはラインマジックとして実装されているのでwindowsでも問題なく使える
-* ls
-* pwd
+ある程度のシェルコマンドはラインマジックとして実装されているのでwindowsでも問題なく使える
+* ls　ファイルリスト表示
+* pwd　
 * cd
 * echo
 * pushd/popd/dirs
