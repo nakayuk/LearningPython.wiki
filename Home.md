@@ -20,9 +20,7 @@ Markdown文法はHTMLコードの略記法みたいなもので、普通のHTML�
 http://it-ebooks.info/book/1041/
 
 ## IPython
-[ipython自体の便利機能一覧](https://damontallen.github.io/IPython-quick-ref-sheets/)
 
-(%time foo()でその一行/セル先頭の%%timeでセル全体の実行時間を計るとか、foo? って打つとヘルプが出てくるとか)
 ## IPython Notebook
 
 [公式のチュートリアル](http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/Notebook/Index.ipynb)
