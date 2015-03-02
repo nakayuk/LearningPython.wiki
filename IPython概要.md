@@ -42,9 +42,9 @@ In [1]: %%timeit piyo1
 ```
 と1文づつ入力して最後にEnterで打ち切る
 
-各マジックの解説: [Built-in magic commands](http://ipython.org/ipython-doc/dev/interactive/magics.html)
-
-[マジック関数まとめ](マジック関数まとめ)
+マジック関数の種類は多すぎるのでよく使うものだけ覚えよう
+* 各マジックの解説: [Built-in magic commands](http://ipython.org/ipython-doc/dev/interactive/magics.html)
+* [よく使うマジック関数まとめ](マジック関数まとめ)
 
 ## 履歴の参照
 カーソルキーの上下↑↓　In Out
