@@ -17,7 +17,7 @@ Pythonの進化は速いので古い解説は避けよう。
 ---
 
 # 環境を導入しよう (主にWindows)
-## インストール
+### インストール
 [Python for Windows インストールメモ](http://www.aoki.ecei.tohoku.ac.jp/~ito/python_windows.html)を見るとよいよ
 * 公式サイトから最新版のインストーラをダウンロードしてインストール
 * コマンドラインシェルでPythonを使えるようにしたいので、インストールしたフォルダ(C:\\Python\*\*など)　とその中のScriptsフォルダ(C:\\Python\*\*\Scriptsなど)　のパスを通す
@@ -29,7 +29,7 @@ Pythonの進化は速いので古い解説は避けよう。
 こうして、シェルで`python`と打つとPython標準の対話型シェルが起動するようになる。
 でもIPythonの対話型シェルipythonの方が強力なのでIPythonパッケージを導入していこう
 
-## パッケージ管理ソフトを使おう
+### パッケージ管理ソフトとは
 Pythonの売りは豊富なパッケージ。
 パッケージの一覧は[PyPI](https://pypi.python.org/pypi) (Python Package Index) で見られるけど、
 ここからいちいち人間がパッケージをインストールやアップデートするのは大変。
@@ -41,7 +41,7 @@ Pythonの売りは豊富なパッケージ。
 * もはや詳しく知る必要がなくなったわけだけど、詳しくは[Python パッケージ管理技術まとめ (pip, setuptools, easy_install, etc)](http://www.yunabe.jp/docs/python_package_management.html) を参照
 * pipは既にパスを通してあるScriptsフォルダに入ってるので、シェルで`pip`と打つと起動して使い方が表示される
 
-### pipの使い方
+### pipを使おう
 使い方は`pip`と打てば出る。fugaコマンドの使い方はヘルプオプション`-h`をつけて`pip fuga -h`と打てば出る。
 [pipの使い方 (2014/1バージョン)](http://tdoc.info/blog/2014/01/15/pip.html)が詳しい
 
