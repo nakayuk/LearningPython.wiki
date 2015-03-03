@@ -1,3 +1,10 @@
+IPythonとは、もともとPythonにあった対話型計算環境を強力に拡張したもので、以下の３つが特徴
+* ipython: もともとPythonにあった対話型シェルを強力に拡張した対話型シェル
+* 「カーネル／フロントエンド」モデル: カーネル（計算実行部分）とフロントエンド（ユーザーインターフェース）の分離
+    - カーネルを別のパソコン上に置いたり、１つのカーネルに複数の人が同時に接続したりできる
+    - フロントエンドは数種類作られていて、その１つがウェブベースのIPython notebook
+*　並列計算お手軽設計
+
 # サイト集
 ## [公式ドキュメント](http://ipython.org/ipython-doc/stable/index.html)
 * [はじめに](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
