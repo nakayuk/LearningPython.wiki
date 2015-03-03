@@ -1,6 +1,6 @@
 # サイト集
-## 公式
-* [チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
+## [公式ドキュメント)](http://ipython.org/ipython-doc/stable/index.html)
+* [はじめに](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
 * [レファレンス](ipython.org/ipython-doc/stable/interactive/reference.html)
 * [IPython Tips & Tricks](http://ipython.org/ipython-doc/stable/interactive/tips.html)
 
