@@ -5,16 +5,13 @@
 ## [Markdown文法](Markdown文法)
 まずはGitHub Wikiを書くためのMarkdown文法について学ぼう！
 
-Markdown文法はHTMLコードの略記法みたいなもので、普通のHTMLコードも混ぜて使えるよ
-
 ## [Python概要](Python概要)
 Pythonの環境を整備して、Pythonを学ぼう！
 
 ## [IPython概要](IPython概要)
 Python書くならIPythonを使おう！
 
-IPythonとは、もともとPythonにあった対話型シェルを強力に拡張した対話型シェルだ
-* 筆者の理解してる範囲でそうだというだけで、どうやらそれだけではないらしい、
+
 
 # 読みたいものリスト
 だいたいTODOリスト。
