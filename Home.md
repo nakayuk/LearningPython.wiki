@@ -16,15 +16,12 @@ Python書くならIPythonを使おう！
 # 読みたいものリスト
 だいたいTODOリスト。
 
-## Python
-本: Pythonによるデータ分析入門 ―NumPy、pandasを使ったデータ処理
+### Python
 
-英語電子版はfreeらしい
-http://it-ebooks.info/book/1041/
 
-## IPython
+### IPython
 
-## IPython Notebook
+### IPython Notebook
 
 [公式のチュートリアル](http://nbviewer.ipython.org/github/ipython/ipython/blob/master/examples/Notebook/Index.ipynb)
 
@@ -36,8 +33,19 @@ http://it-ebooks.info/book/1041/
 
 [Navier-Stokes](http://nbviewer.ipython.org/github/barbagroup/CFDPython/blob/master/lessons/01_Step_1.ipynb)
 
-## matplotlib
+### matplotlib
 [公式のチュートリアル](http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-4-Matplotlib.ipynb)
 
-## Cython
+### Cython
 <http://nbviewer.ipython.org/github/ipython/ipython/blob/1.x/examples/notebooks/Cell%20Magics.ipynb>
+
+### Numpy
+[NumPy 利用ノート](https://showa-yojyo.github.io/note/python-numpy.html)
+
+### SciPy
+[Python Scientific Lecture Notes](http://scipy-lectures.github.io/)
+
+### scikit-learn
+[scikit-learn Tutorials](http://scikit-learn.org/stable/tutorial/)
+
+### pandas
