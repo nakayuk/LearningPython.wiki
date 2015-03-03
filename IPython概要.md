@@ -103,3 +103,14 @@ start|2001
 2014年夏頃より、IPythonは言語に依存しないより大きなプロジェクトJupiterへと発展
 * Jupiter: 言語に依らないウェブベース対話型計算プラットフォーム
 * Julia, Python, Rをもじった命名だが、[現在の対応言語](https://github.com/ipython/ipython/wiki/IPython-kernels-for-other-languages)は30を超えている。IJulia, IPython, IRKernelの他、IHaskell, IRuby, IGo, IScala, IErlang, IPerl, IMatlab, IJavascriptなど他多数
+
+---
+## 感想
+IPythonはとても便利。Python標準の対話型シェルの完全な上位互換に見える
+
+良いか悪いかは別として、IPythonはPythonの思想に完全には従ってはいない
+* 2系から3系になるときにprint文をprint()関数にしたように、Pythonは文法体系の簡潔さ・統一性を重んじている。
+マジック関数は便利だがその思想に逆行するように見える
+    - これは著者の勝手な解釈だが、IPythonには「エディタやIDEで書く文法を対話型シェルに強制するのは合理的ではない」という思想があるように思える、IPython製作者がその思想を意識しているかどうかは別として。著者はPythonの思想にとても共感してきた人間だが、そのような思想ならばそれはそれで同意できる。実際、基本的にはマジック関数は対話型シェルで打つ使い捨てコードとしてしか使わない。他人に見せる部分ではなく自分とIPythonさえ分かれば良い部分では、可読性より利便性を優先するのはある程度合理的であるように思える
+
+* 
