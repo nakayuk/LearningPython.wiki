@@ -1,3 +1,4 @@
+# 資料集
 # [公式ドキュメント](http://docs.python.jp/3/)
 * [チュートリアル](http://docs.python.jp/3.4/tutorial/)
 * [言語リファレンス](http://docs.python.jp/3/reference/)
@@ -9,6 +10,11 @@ Pythonの進化は速いので古い解説は避けよう。
 * [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
+
+# 科学計算
+* [Pythonによるデータ分析入門 ―NumPy、pandasを使ったデータ処理](http://it-ebooks.info/book/1041/
+)
+書籍。英語pdf版は無料
 
 ---
 
