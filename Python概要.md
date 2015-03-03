@@ -1,18 +1,26 @@
 # 資料集
+Pythonの進化は速いので古い解説は避けよう。
+特に、数年以上前だとPython 2系の解説が多いんだけどPython 2系は今のPython 3系と互換性がないので避けよう
+
 ### [公式ドキュメント](http://docs.python.jp/3/)
 * [チュートリアル](http://docs.python.jp/3.4/tutorial/)
 * [言語リファレンス](http://docs.python.jp/3/reference/)
 * [標準ライブラリ](http://docs.python.jp/3.4/library/)
 
-### 入門サイト
-Pythonの進化は速いので古い解説は避けよう。
-特に、数年以上前だとPython 2系の解説が多いんだけどPython 2系は今のPython 3系と互換性がないので避けよう
-* [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)　99円のKindle版も買っとくと便利
+### サイト
+* [Dive into Python 3 日本語版](http://diveintopython3-ja.rdy.jp/)
+    - 99円のKindle版も買っとくと便利
 * [Python 入門](http://python.keicode.com/)
-
-### 科学計算
-* [Pythonによるデータ分析入門 ―NumPy、pandasを使ったデータ処理](http://it-ebooks.info/book/1041/
-)　書籍。英語pdf版は無料
+* [Free Python Books](http://www.onlineprogrammingbooks.com/python/)
+    - ある人曰く、"An Introduction to Python", "Become a Code Breaker with Python",　"Programming Computer Vision with Python"がおすすめらしい（見てすらいない顔）
+* 
+### 書籍
+* "Programming in Python 3"
+    - 最新版は2nd Editionかな
+* "Pythonによるデータ分析入門 ―NumPy、pandasを使ったデータ処理"
+    - IPythonも書いてて評判いいらしい。[英語pdf版](http://it-ebooks.info/book/1041/)は無料
+* "SciPy and NumPy"
+    - [英語pdf版](http://it-ebooks.info/book/1280/)は無料
 
 ---
 
