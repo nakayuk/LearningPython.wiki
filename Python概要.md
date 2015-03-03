@@ -23,7 +23,7 @@ Pythonの進化は速いので古い解説は避けよう。
         + パスが通っているかどうかは、シェルで`path`と打って全てのpathを表示してみれば分かる
 
 こうして、シェルで`python`と打つとPython標準の対話型シェルが起動するようになる。
-でもIPythonという対話型シェルの方が強力なのでIPythonパッケージを導入していこう
+でもIPythonの対話型シェルipythonの方が強力なのでIPythonパッケージを導入していこう
 
 ## パッケージ管理ソフトを使おう
 Pythonの売りは豊富なパッケージ。
@@ -52,7 +52,7 @@ Pythonの売りは豊富なパッケージ。
 とりあえずインストールするもの
 * IPython関連すべて: `pip install ipython[all]`
 
-これでシェルに`ipython`と打てばIPythonの対話型シェルであるipythonが起動するようになる
+これでシェルに`ipython`と打てばIPythonの対話型シェルipythonが起動するようになる
 
 ---
 
