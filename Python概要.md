@@ -17,7 +17,7 @@ Pythonの進化は速いので古い解説は避けよう。
 ---
 
 # 環境を導入しよう (主にWindows)
-### インストール
+### Pythonをインストールしよう
 [Python for Windows インストールメモ](http://www.aoki.ecei.tohoku.ac.jp/~ito/python_windows.html)を見るとよいよ
 * 公式サイトから最新版のインストーラをダウンロードしてインストール
 * コマンドラインシェルでPythonを使えるようにしたいので、インストールしたフォルダ(C:\\Python\*\*など)　とその中のScriptsフォルダ(C:\\Python\*\*\Scriptsなど)　のパスを通す
@@ -29,7 +29,7 @@ Pythonの進化は速いので古い解説は避けよう。
 こうして、シェルで`python`と打つとPython標準の対話型シェルが起動するようになる。
 でもIPythonの対話型シェルipythonの方が強力なのでIPythonパッケージを導入していこう
 
-### パッケージ管理ソフトとは
+### パッケージ管理ソフトを使おう
 Pythonの売りは豊富なパッケージ。
 パッケージの一覧は[PyPI](https://pypi.python.org/pypi) (Python Package Index) で見られるけど、
 ここからいちいち人間がパッケージをインストールやアップデートするのは大変。
@@ -53,7 +53,7 @@ Pythonの売りは豊富なパッケージ。
 * インストール済パッケージ一覧: `pip freeze` または `pip list`(こちらはpipとsetuptoolsも表示される)
    - freezeでは、"パッケージ==バージョン"というフォーマット(要件フォーマット)で表示される。同じパッケージを全部インストールしたい他のパソコンがあるときは、この一覧をtxtファイルにして渡し、要件オプション`-r`を使って`pip install -r hoge.txt`とすればよい
 
-とりあえずインストールするもの
+### パッケージをインストールしよう
 * IPython関連すべて: `pip install ipython[all]`
 
 これでシェルに`ipython`と打てばIPythonの対話型シェルipythonが起動するようになる
