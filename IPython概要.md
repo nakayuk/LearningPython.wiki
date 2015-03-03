@@ -1,11 +1,15 @@
+## 公式
 * [公式チュートリアル](http://ipython.org/ipython-doc/stable/interactive/tutorial.html)
-* [IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
+* [公式レファレンス](ipython.org/ipython-doc/stable/interactive/reference.html)
 * [IPython Tips & Tricks](http://ipython.org/ipython-doc/stable/interactive/tips.html)
+
+## その他
+* [IPythonの使い方](http://qiita.com/5t111111/items/7852e13ace6de288042f)
+
+---
 
 以下、主な機能について説明していく
 * 機能の早見表 : [IPython quick ref sheets](https://damontallen.github.io/IPython-quick-ref-sheets/)
-
----
 
 ## タブ補完
 何でも補完できる
