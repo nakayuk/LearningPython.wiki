@@ -11,8 +11,8 @@ Pythonの環境を整備して、Pythonを学ぼう！
 ## [IPython概要](IPython概要)
 Pythonで対話型計算するならIPythonを使おう！
 
-## [IPython notebook概要](IPython notebook概要)
-IPythonのユーザーインターフェースはIPython notebookで決まり！
+## [IPython Notebook概要](IPython Notebook概要)
+IPythonのユーザーインターフェースはIPython Notebookで決まり！
 
 # 読みたいものリスト
 だいたいTODOリスト。
