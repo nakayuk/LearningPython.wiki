@@ -1,6 +1,7 @@
-このページは、
-[su324749さんのmarkdown-memo](https://github.com/su324749/markdown-memo/blob/master/markdown.md)
-などの内容を圧縮して自分用に再構成した感じのページです
+Markdown文法はHTMLコードの略記法みたいなもので、普通のHTMLコードも混ぜて使えるよ
+
+以下、主な文法事項について説明していくよ
+* [su324749さんのmarkdown-memo](https://github.com/su324749/markdown-memo/blob/master/markdown.md)などの内容を圧縮して自分用に再構成したものです
 
 ---
 
