@@ -1,4 +1,4 @@
-# [公式](http://docs.python.jp/3/)
+# [公式ドキュメント](http://docs.python.jp/3/)
 * [チュートリアル](http://docs.python.jp/3.4/tutorial/)
 * [言語リファレンス](http://docs.python.jp/3/reference/)
 * [標準ライブラリ](http://docs.python.jp/3.4/library/)
