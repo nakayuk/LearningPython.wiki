@@ -3,7 +3,7 @@
 
 # 目次
 ## [Markdown文法](Markdown文法)
-まずはGitHub Wikiを書くためのMarkdown文法について学ぼう！
+まずはGitHub Wikiを書くためのMarkdown文法について学ぼう！筆者が！
 
 ## [Python概要](Python概要)
 Pythonの環境を整備して、Pythonを学ぼう！
