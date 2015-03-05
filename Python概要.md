@@ -13,12 +13,12 @@ Pythonの進化は速いので古い解説は避けよう。
 * [Python 入門](http://python.keicode.com/)
 * [Free Python Books](http://www.onlineprogrammingbooks.com/python/)
     - ある人曰く、"An Introduction to Python", "Become a Code Breaker with Python",　"Programming Computer Vision with Python"がおすすめらしい（見てすらいない顔）
-* 
+
 ### 書籍
 * "Programming in Python 3"
     - 最新版は2nd Editionかな
-* "Pythonによるデータ分析入門 ―NumPy、pandasを使ったデータ処理"
-    - IPythonも書いてて評判いいらしい。[英語pdf版](http://it-ebooks.info/book/1041/)は無料
+* "Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython", 2012
+    - [英語pdf版](http://it-ebooks.info/book/1041/)は無料。和訳本は 『Pythonによるデータ分析入門 ―NumPy、pandasを使ったデータ処理』
 * "SciPy and NumPy"
     - [英語pdf版](http://it-ebooks.info/book/1280/)は無料
 
