@@ -4,9 +4,9 @@ IPython Notebookは、IPythonの「カーネル（計算実行部分）／フロ
 
 コードの開発や実行、データ処理をブラウザ上で対話的に行いながら、入力コードや出力結果（matplotlibライブラリによる図など）からなるノートブックファイル（.ipynbファイル）を作成できる
 * LaTeXの数式やHTML、Markdown文法など多くの記述方法をサポート
-* 内部はテキスト形式のJSON(JavaScript Object Notation)ファイルであり、IPython Notebookをインストールしていなくても見られるし、バージョン管理が容易
+* 内部はテキスト形式のJSON(JavaScript Object Notation)ファイルであり、IPythonをインストールしていなくても見られるし、バージョン管理が容易
 * nbconvertコマンドにより、HTML, LaTeX, PDF, スライドショーなど様々な形式に変換できる
-
+* ノートブック共有サービス[nbviewer](http://nbviewer.ipython.org/)で固有のウェブページとして公開・共有できる
 
 ---
 
