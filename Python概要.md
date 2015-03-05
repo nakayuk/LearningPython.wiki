@@ -15,12 +15,12 @@ Pythonの進化は速いので古い解説は避けよう。
     - ある人曰く、"An Introduction to Python", "Become a Code Breaker with Python",　"Programming Computer Vision with Python"がおすすめらしい（見てすらいない顔）
 
 ### 書籍
-* "Programming in Python 3"
-    - 最新版は2nd Editionかな
+* "Programming in Python 3 (2nd Edition)", 2009
+    - 2nd Editionの和訳はまだ出てないっぽい
 * "Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython", 2012
     - [英語pdf版](http://it-ebooks.info/book/1041/)は無料。和訳本は 『Pythonによるデータ分析入門 ―NumPy、pandasを使ったデータ処理』
-* "SciPy and NumPy"
-    - [英語pdf版](http://it-ebooks.info/book/1280/)は無料
+* "SciPy and NumPy",2012
+    - 和訳はまだ出てないっぽい。[pdf版](http://it-ebooks.info/book/1280/)は無料
 
 ---
 
