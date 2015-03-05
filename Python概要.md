@@ -1,6 +1,6 @@
 # 資料集
 Pythonの進化は速いので古い解説は避けよう。
-特に、数年以上前だとPython 2系の解説が多いんだけどPython 2系は今のPython 3系と互換性がないので避けよう
+特に、数年以上前だとPython 2系の解説が多いんだけどPython 2系は今のPython 3系と互換性がないので避けるか注意して読もう
 
 ### [公式ドキュメント](http://docs.python.jp/3/)
 * [チュートリアル](http://docs.python.jp/3.4/tutorial/)
