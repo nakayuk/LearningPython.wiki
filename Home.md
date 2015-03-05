@@ -2,8 +2,7 @@
 自分用のPython学習ノートです
 
 # 目次
-## [Markdown文法](Markdown文法)
-まずはGitHub Wikiを書くためのMarkdown文法について学ぼう！筆者が！
+
 
 ## [Python概要](Python概要)
 Pythonの環境を整備して、Pythonを学ぼう！
@@ -13,6 +12,9 @@ Pythonで対話型計算するならIPythonを使おう！
 
 ## [IPython Notebook概要](IPython Notebook概要)
 IPythonのユーザーインターフェースはIPython Notebookで決まり！
+
+## [Markdown文法](Markdown文法)
+IPython NotebookでもサポートしているHTMLの略記法だよ！Markdown文法はこのGitHub Wikiを書くために必要だったので、筆者はまず最初にここから書いたぞ！
 
 # 読みたいものリスト
 だいたいTODOリスト。
