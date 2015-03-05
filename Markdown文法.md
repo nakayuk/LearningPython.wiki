@@ -158,5 +158,5 @@ GitHub Wikiではマークダウン文法で数式を書けないのが大きな
 * 数式を画像として貼り付けるしかないっぽい
     - 画像生成サイト: [Share The Formula You Found](http://formula.s21g.com/)
     - mimetexやtexvcなどといった技術使えばできるかも(特に試していない)
-* [Qiita(キータ)](http://qiita.com/Qiita/items/c686397e4a0f4f11683d)というサービスでは
+* [Qiita(キータ)](http://qiita.com/Qiita/items/c686397e4a0f4f11683d)という似たサービスでは
 \`\`\`ではさむときに\`\`\`の後にmathと付けるだけでTeX打てるらしいのに
