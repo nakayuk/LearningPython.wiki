@@ -29,9 +29,7 @@ IPython Notebookは、IPythonの「カーネル（計算実行部分）／フロ
     - コードを書く部分。デフォルトの言語はPython
     - セルを実行するとカーネルで計算され、計算結果がセルの出力として下に表示される。計算結果はテキストのみならず、図（matplotlibのプロット）やHTMLの表（pandasのデータ）などさまざま
 * Markdownセル
-    - 文書を書く部分。HTMLやマークダウン文法、LaTeX(MathJax)が使える。$ではさむとインライン数式、$$ではさむと別行立ての数式が書けるほか、\\begin{equation}...\\end{equation}や\\begin{align}...\\end{align}といった標準的な数式環境も使えたり、\\newcommandでLaTeXマクロを定義できる
+    - 文書や見出しを書く部分。HTMLやマークダウン文法、LaTeX(MathJax)が使える。$ではさむとインライン数式、$$ではさむと別行立ての数式が書けるほか、\\begin{equation}...\\end{equation}や\\begin{align}...\\end{align}といった標準的な数式環境も使えたり、\\newcommandでLaTeXマクロを定義できる
     - セルを実行するとmarkdwonやtexが実行されhtml文章に埋め込まれる
 * Rawセル
     - 直接出力に書くことができる。実行されない
-* Headingセル
-    - 見出しを書く部分。大きさは６段階
