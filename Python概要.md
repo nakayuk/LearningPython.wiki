@@ -64,7 +64,7 @@ Pythonの売りは豊富なパッケージ。
 ### パッケージをインストールしよう
 * IPython関連すべて: `pip install ipython[all]`
 
-これでシェルに`ipython`と打てばIPythonの対話型シェルipythonが起動するようになる
+これでシェルに`ipython`と打てばIPythonの対話型シェルipythonが起動するようになる。IPython Notebookを起動するには`ipython notebook`
 
 ---
 
