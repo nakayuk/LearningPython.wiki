@@ -79,6 +79,6 @@ ver|year
 3.3|2012.09
 3.4|2014.03
 
-作者はオランダ人のGuido van Rossum (2005-2012 Google, 2013- Dropbox)
+作者はオランダ人のグイド Guido van Rossum (2005-2012 Google, 2013- Dropbox)
 
 Pythonを使っている有名なサービス: YouTube, Dropbox, Instagram, Reddit, edX
