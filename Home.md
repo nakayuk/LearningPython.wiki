@@ -9,7 +9,7 @@ Pythonの環境を整備して、Pythonを学ぼう！
 
 ## [IPython概要](IPython概要)
 Pythonで対話型計算するならIPythonを使おう！
-### [マジック関数まとめ](マジック関数まとめ)
+* [マジック関数まとめ](マジック関数まとめ)
 
 ## [IPython Notebook概要](IPython Notebook概要)
 IPythonのユーザーインターフェースはIPython Notebookで決まり！
