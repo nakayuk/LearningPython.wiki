@@ -2,7 +2,7 @@ IPython Notebookは、IPythonの「カーネル（計算実行部分）／フロ
 * 従来のコンソール画面よりも自由度の高いMathematicaノートブック的なインターフェース
 * Webアプリケーションである
 
-コードの開発や実行、データ処理をブラウザ上で対話的に行いながら、入力コードや出力結果（matplotlibライブラリによる図など）からなる*ノートブック*ファイル（.ipynbファイル）を作成できる
+コードの開発や実行、データ処理をブラウザ上で対話的に行いながら、入力コードや出力結果（matplotlibライブラリによる図など）からなる文章形式の*ノートブック*ファイル（.ipynbファイル）を作成できる
 * LaTeXの数式やHTML、Markdown文法など多くの記述方法をサポート
 * 内部はテキスト形式のJSON(JavaScript Object Notation)ファイルであり、IPythonをインストールせずに見られるし、バージョン管理が容易
 * nbconvertコマンドにより、HTML, LaTeX, PDF, スライドショーなど様々な形式に変換できる
@@ -24,8 +24,8 @@ IPython Notebookは、IPythonの「カーネル（計算実行部分）／フロ
 
 
 # セル
-ノートブックは、*セル*と呼ばれる文章入力フィールドを並べたもの。
-* セルを選択して`Enter`でそのセル内を編集するモード（Editモード）へ入り、`Esc`でセル選択モード（Commandモード）へ戻る
+ノートブックは、*セル*と呼ばれる文章入力フィールドを並べたもの
+* セルを選択して`Enter`でそのセル内を編集するモード（Editモード）へ入り、`Esc`でセルを選択するモード（Commandモード）へ戻る
 
 セルは３種類
 * Codeセル（Commandモードで`Y`）
@@ -43,11 +43,11 @@ IPython Notebookは、IPythonの「カーネル（計算実行部分）／フロ
 * `Alt+Enter`　セルを実行し、直下に新しいセルを作って移動
 
 # キーボードショートカット
-すべての操作はマウスでできるが、キーボードショートカットが便利。キーボードショートカットの一覧はCommandモードで`H`で見られる
+マウスでも全ての操作ができるが、キーボードショートカットが便利。キーボードショートカットの一覧はCommandモードで`H`で見られる
 
 * `Ctrl+S` : セーブする
 
-Commandモード
+Commandモード（セル選択モード）では
 * `A` : 直上に新しいセルを作る
 * `B` : 直下に新しいセルを作る
 * `X` : セルをcut
@@ -57,37 +57,21 @@ Commandモード
 * `DD` : セルを削除
 * `Z` : 直前のセル削除を取り消す
 * `Shift-M` : 下のセルと合併
-
 * `L` : コードの行番号を表示／非表示
 * `O` : 出力を表示／非表示
-
 * `Space` : 下へスクロール
 * `Shift-Space` : 上へスクロール
-
 * `II` : カーネルを中断（interrupt）
 * `00` : カーネルを再起動
 
-
-Tab : code completion or indent
-Shift-Tab : tooltip
-Ctrl-] : indent
-Ctrl-[ : dedent
-Ctrl-A : select all
-Ctrl-Z : undo
-Ctrl-Shift-Z : redo
-Ctrl-Y : redo
-Ctrl-Home : go to cell start
-Ctrl-Up : go to cell start
-Ctrl-End : go to cell end
-Ctrl-Down : go to cell end
-Ctrl-Left : go one word left
-Ctrl-Right : go one word right
-Ctrl-Backspace : delete word before
-Ctrl-Delete : delete word after
-
-Ctrl-M : command mode
-Ctrl-S : Save and Checkpoint
-Up : move cursor up or previous cell
-Down : move cursor down or next cell
-Ctrl-Shift-- : split cell
-Ctrl-Shift-Subtract : split cell
+Editモード（セル編集モード）では`Ctrl`を押しながら
+* `]` : インデントする
+* `[` : インデントを取り消す
+* `A` : すべて選択
+* `Z` : 直前の操作を取り消す
+* `Y` : 取り消した操作をやり直す
+* `↑/↓` : セルの一番上／下へ移動
+* `→/←` : １単語ぶん右／左へ移動
+* `Backspace` : 直前の１単語消去
+* `Delete` : 直後の１単語消去
+* `Shift+-` : セルを分割
