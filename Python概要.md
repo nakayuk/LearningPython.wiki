@@ -14,6 +14,7 @@ Pythonの進化は速いので古い解説は避けよう。
 * [Free Python Books](http://www.onlineprogrammingbooks.com/python/)
     - ある人曰く、"An Introduction to Python", "Become a Code Breaker with Python",　"Programming Computer Vision with Python"がおすすめらしい（見てすらいない顔）
 * [朱鷺の杜Wiki Python](http://ibisforest.org/index.php?python)
+
 ### 書籍
 * "Programming in Python 3 (2nd Edition)", 2009
     - 2nd Editionの和訳はまだ出てないっぽい
