@@ -77,3 +77,9 @@ Editモード（セル編集モード）では`Ctrl`を押しながら
 * `Backspace` : 直前の１単語消去
 * `Delete` : 直後の１単語消去
 * `Shift　-` : セルを分割
+
+---
+
+GitHub Wiki v.s. IPython Notebook
+   - IPython Notebookの方が書きやすいのだけれど、ファイルの修正が面倒
+   - ローカルにある.ipnbファイルを書き換え、その変更をGitでコミットし、そのファイルのGitHubでのURLをnbviwerに投げる
